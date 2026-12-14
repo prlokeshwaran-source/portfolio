@@ -1,0 +1,21 @@
+.project-card { display: block; min-width: 0; }
+.project-art { position: relative; display: grid; min-height: 230px; place-items: center; overflow: hidden; border: 1px solid #ffffff0c; border-radius: 5px; }
+.project-card--orbit .project-art { background: radial-gradient(ellipse at 50% 48%, #5c7951 0%, #293c34 23%, #111916 57%, #0d0e0e 100%); }
+.project-card--form .project-art { background: linear-gradient(145deg, #342c26, #171513 64%, #11100f); }
+.project-number, .project-arrow { position: absolute; top: 15px; color: #ffffff8a; font-size: 0.7rem; }
+.project-number { left: 16px; }
+.project-arrow { right: 16px; font-size: 1rem; transition: transform 180ms ease; }
+.project-card:hover .project-arrow { transform: translate(3px, -3px); }
+.orbit-scene { position: relative; width: 160px; height: 160px; }
+.orbit-ring { position: absolute; inset: 18px -22px; border: 1px solid #d6e2c6a0; border-radius: 50%; transform: rotate(-25deg); box-shadow: 0 0 26px #d6e2c622; }
+.orbit-planet { position: absolute; top: 39px; left: 39px; width: 82px; height: 82px; border-radius: 50%; background: radial-gradient(circle at 32% 30%, #f4e7bd, #b78c60 45%, #4c3330 78%); box-shadow: 0 0 48px #f0c59466; }
+.orbit-moon { position: absolute; top: 22px; left: 22px; width: 18px; height: 18px; border-radius: 50%; background: #e2e6ce; box-shadow: 0 0 22px #e2e6ceaa; }
+.type-scene { position: relative; display: flex; align-items: center; justify-content: center; width: 78%; height: 66%; color: #eee9df; font-size: clamp(3rem, 7vw, 5rem); font-weight: 650; letter-spacing: -0.09em; }
+.type-scene > span { position: relative; z-index: 1; }
+.type-dot { color: #ec9564; }
+.type-scene i { position: absolute; width: 60%; height: 34%; border: 1px solid #ec956455; transform: rotate(-12deg); }
+.project-caption { display: flex; justify-content: space-between; align-items: flex-start; padding-top: 15px; }
+.project-caption h3 { margin: 0; font-size: 0.95rem; font-weight: 550; }
+.project-caption p, .project-year { margin: 5px 0 0; color: var(--muted); font-size: 0.75rem; }
+.project-year { margin-top: 3px; }
+@media (max-width: 600px) { .project-art { min-height: 200px; } }

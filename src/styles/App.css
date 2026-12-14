@@ -1,0 +1,2 @@
+:root { --black: #000; --white: #f3f3ef; --muted: #94948f; --line: #ffffff1c; --accent: #c7ff68; }
+.App { min-height: 100vh; background: var(--black); }
