@@ -85,29 +85,7 @@ const projects = {
     stack: ['React', 'Java', 'Spring Boot', 'MongoDB', 'OCR', 'Gemini API'],
     liveUrl: 'https://fintech360.vercel.app/',
   },
-  'order-wallet': {
-    number: '06',
-    category: 'ORDER, PAYMENT & WALLET API',
-    title: 'Customer Order, Payment & Wallet Management System',
-    summary: 'A Spring Boot REST API for managing customers, orders, payments, digital materials, referrals, and wallet transactions.',
-    overview: 'Admin tools support customer and order setup, digital material management, and payment tracking. Customers can track orders, manage referrals, review wallet activity, and access purchased notes and materials after successful payment.',
-    features: [
-      { title: 'Admin management', description: 'Add customers, create orders, manage digital materials, and track payment status.' },
-      { title: 'Customer orders', description: 'Customers can securely access order information and track order progress.' },
-      { title: 'Wallet and referrals', description: 'View wallet balance and transactions, and manage referral activity.' },
-      { title: 'Payment-based material access', description: 'Customers can view or download purchased notes and materials only after successful payment.' },
-      { title: 'Design principles', description: 'The system applies DRY (Don’t Repeat Yourself), KISS (Keep It Simple), and SOLID principles to support clear, maintainable code.' },
-      { title: 'Data persistence', description: 'Hibernate, JPA, and ORM support relational operations, while MongoDB stores flexible notes and material documents.' },
-      { title: 'REST API design', description: 'RESTful APIs cover customer, order, payment, referral, wallet, and material management.' },
-    ],
-    workflow: [
-      { title: 'Admin workflow', steps: ['Add customer', 'Create customer order', 'Add or manage digital materials', 'Track payment status'] },
-      { title: 'Customer purchase workflow', steps: ['Sign in securely', 'View and track order', 'Complete payment', 'Successful payment unlocks purchased materials', 'View or download notes and materials'] },
-      { title: 'Wallet and referral workflow', steps: ['Open wallet or referral section', 'Review balance and transactions', 'Manage referral activity'] },
-    ],
-    stack: ['Spring Boot', 'Hibernate', 'JPA', 'ORM', 'MySQL', 'MongoDB', 'REST API'],
-    liveUrl: 'https://rkfrontend.vercel.app/',
-  },
+ 
 };
 
 function ProjectDetailsPage({ projectId }) {
