@@ -17,6 +17,9 @@ const skillCategories = [
     { name: 'MySQL', logo: devicon('mysql') }, { name: 'MongoDB', logo: devicon('mongodb') },
     { name: 'PostgreSQL', logo: devicon('postgresql') },
   ] },
+  { title: 'Cloud & Hosting', skills: [
+    { name: 'AWS', mark: 'AWS' }, { name: 'VPS', mark: 'VPS' }, { name: 'Hostinger', mark: 'H' },
+  ] },
   { title: 'API Handling', skills: [
     { name: 'REST APIs', logo: devicon('postman') }, { name: 'JSON', mark: '{ }' }, { name: 'TOON', mark: 'Tn' },
   ] },
