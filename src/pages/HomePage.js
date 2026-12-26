@@ -19,6 +19,7 @@ const skillCategories = [
   ] },
   { title: 'Cloud & Hosting', skills: [
     { name: 'AWS', mark: 'AWS' }, { name: 'VPS', mark: 'VPS' }, { name: 'Hostinger', mark: 'H' },
+    { name: 'Firebase', logo: devicon('firebase') },
   ] },
   { title: 'API Handling', skills: [
     { name: 'REST APIs', logo: devicon('postman') }, { name: 'JSON', mark: '{ }' }, { name: 'TOON', mark: 'Tn' },
